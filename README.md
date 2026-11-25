@@ -32,6 +32,13 @@
 7.	Compile that file with C compiler and verify the output.
 
 # INPUT
+
+ c=a+b
+
 # OUTPUT
+
+<img width="827" height="432" alt="image" src="https://github.com/user-attachments/assets/0b2f670d-d87f-4ef4-9e95-e6f4e4ab2deb" />
+
+
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
